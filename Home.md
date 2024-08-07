@@ -30,3 +30,7 @@ En 5 minutes
 
 ![image](https://github.com/user-attachments/assets/2e862142-8b72-40e1-9980-580fa7782326)
 
+En 15 minutes
+
+![image](https://github.com/user-attachments/assets/7cee57e3-aef4-4d49-8863-cffc84eaaf59)
+
