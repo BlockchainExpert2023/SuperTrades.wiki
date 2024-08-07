@@ -5,3 +5,7 @@ XRPUSDT le 07/08/2024
 Point d'entrée Short sur le chart ci-après ?
 
 ![image](https://github.com/user-attachments/assets/3183ce37-9d2e-41fc-90de-11c2e6381beb)
+
+Pour l'instant ça semble partir vers le bas...
+
+![image](https://github.com/user-attachments/assets/6c034adb-82ad-4666-a93f-78aa4962e68f)
