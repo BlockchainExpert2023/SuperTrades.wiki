@@ -46,3 +46,6 @@ En 5 minutes
 
 ![image](https://github.com/user-attachments/assets/858198d1-4cd0-42bc-835e-da6f6d1fa405)
 
+En 15 minutes
+
+![image](https://github.com/user-attachments/assets/923f9636-b1b8-4023-9d47-77eeb8d9b529)
